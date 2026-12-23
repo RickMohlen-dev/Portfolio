@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,6 +8,7 @@
     <title>Rick Möhlen | Software Developer</title>
 
     <link rel="stylesheet" href="css/style.css">
+
     <script src="js/script.js" defer></script>
 </head>
 
@@ -25,8 +25,8 @@
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
             <a href="#github">GitHub</a>
+            <a href="#contact">Contact</a>
         </div>
     </nav>
 
@@ -34,37 +34,50 @@
     <!-- Home Section -->
     <section id="home">
 
-        <div class="hero-content">
+        <div class="hero-container">
 
-            <span class="hero-label">HELLO, I'M A DEVELOPER</span>
+            <div class="hero-image-container">
+                <img
+                    src="images/me.jpeg"
+                    alt="Photo of Rick Möhlen"
+                    class="hero-image"
+                >
+            </div>
 
-            <h1>Hi, I'm <span>Rick Möhlen.</span></h1>
+            <div class="hero-content">
 
-            <h2>Software Developer Student</h2>
+                <span class="hero-label">HELLO, I'M A DEVELOPER</span>
 
-            <p>
-                I'm Rick, a Software Developer student currently learning
-                and developing my skills in web development and programming.
-                I enjoy building projects, exploring new technologies and
-                improving my skills along the way.
-            </p>
+                <h1>Hi, I'm <span>Rick Möhlen.</span></h1>
 
-            <div class="hero-buttons">
+                <h2>Software Developer Student</h2>
 
-                <a href="#projects" class="hero-button primary">
-                    View My Projects
-                    <span>↗</span>
-                </a>
+                <p>
+                    I'm Rick, a Software Developer student currently learning
+                    and developing my skills in web development and programming.
+                    I enjoy building projects, exploring new technologies and
+                    improving my skills along the way.
+                </p>
 
-                <a href="#contact" class="hero-button secondary">
-                    Contact Me
-                </a>
-                <a href="documents/CVRick.pdf"
-                class="hero-button secondary"
-                download>
-                Download CV
-                <span>↓</span>
-                </a>
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="hero-button primary">
+                        View My Projects
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#contact" class="hero-button secondary">
+                        Contact Me
+                    </a>
+
+                    <a href="documents/Rick-Mohlen-CV.pdf"
+                       class="hero-button secondary"
+                       download>
+                        Download CV
+                        <span>↓</span>
+                    </a>
+
+                </div>
 
             </div>
 
@@ -152,7 +165,6 @@
 
         <div class="skills-grid">
 
-            <!-- Frontend -->
             <div class="skill-card">
 
                 <span class="skill-category">01 / FRONTEND</span>
@@ -179,7 +191,7 @@
 
             </div>
 
-            <!-- Backend -->
+
             <div class="skill-card">
 
                 <span class="skill-category">02 / BACKEND</span>
@@ -194,7 +206,7 @@
 
             </div>
 
-            <!-- Database -->
+
             <div class="skill-card">
 
                 <span class="skill-category">03 / DATABASE</span>
@@ -238,44 +250,31 @@
 
                 <div class="project-slideshow">
 
-                    <img
-                        src="images/portfolio-home.png"
-                        alt="Personal Portfolio homepage"
-                        class="slide active"
-                    >
+                    <img src="images/portfolio-home.png"
+                         alt="Personal Portfolio homepage"
+                         class="slide active">
 
-                    <img
-                        src="images/portfolio-projects.png"
-                        alt="Personal Portfolio projects page"
-                        class="slide"
-                    >
+                    <img src="images/portfolio-projects.png"
+                         alt="Personal Portfolio projects page"
+                         class="slide">
 
-                    <img
-                        src="images/portfolio-skills.png"
-                        alt="Personal Portfolio skills page"
-                        class="slide"
-                    >
+                    <img src="images/portfolio-skills.png"
+                         alt="Personal Portfolio skills page"
+                         class="slide">
 
-                    <button
-                        type="button"
-                        class="slide-button prev"
-                        aria-label="Previous portfolio image"
-                    >
-                        &#10094;
-                    </button>
+                    <button type="button" class="slide-button prev"
+                            aria-label="Previous portfolio image">&#10094;</button>
 
-                    <button
-                        type="button"
-                        class="slide-button next"
-                        aria-label="Next portfolio image"
-                    >
-                        &#10095;
-                    </button>
+                    <button type="button" class="slide-button next"
+                            aria-label="Next portfolio image">&#10095;</button>
 
                     <div class="slide-dots">
-                        <button type="button" class="dot active" aria-label="Show image 1"></button>
-                        <button type="button" class="dot" aria-label="Show image 2"></button>
-                        <button type="button" class="dot" aria-label="Show image 3"></button>
+                        <button type="button" class="dot active"
+                                aria-label="Show image 1"></button>
+                        <button type="button" class="dot"
+                                aria-label="Show image 2"></button>
+                        <button type="button" class="dot"
+                                aria-label="Show image 3"></button>
                     </div>
 
                 </div>
@@ -297,24 +296,18 @@
                     </div>
 
                     <div class="project-details">
-
                         <h4>What I learned</h4>
-
                         <p>
                             Building website layouts, styling with CSS
                             and creating a responsive design.
                         </p>
-
                     </div>
 
-                    <a
-                        href="https://github.com/RickMohlen-dev/Portfolio"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link"
-                    >
-                        View on GitHub
-                        <span>↗</span>
+                    <a href="https://github.com/RickMohlen-dev/Portfolio"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View on GitHub <span>↗</span>
                     </a>
 
                 </div>
@@ -327,37 +320,31 @@
 
                 <div class="project-slideshow">
 
-                    <img
-                        src="images/levelup-homepage.png"
-                        alt="LevelUp Hardware homepage"
-                        class="slide active"
-                    >
+                    <img src="images/levelup-homepage.png"
+                         alt="LevelUp Hardware homepage"
+                         class="slide active">
 
-                    <img
-                        src="images/levelup-products.png"
-                        alt="LevelUp Hardware products page"
-                        class="slide"
-                    >
+                    <img src="images/levelup-products.png"
+                         alt="LevelUp Hardware products page"
+                         class="slide">
 
-                    <button
-                        type="button"
-                        class="slide-button prev"
-                        aria-label="Previous LevelUp image"
-                    >
-                        &#10094;
-                    </button>
+                    <img src="images/levelup-details.png"
+                         alt="LevelUp Hardware product details"
+                         class="slide">
 
-                    <button
-                        type="button"
-                        class="slide-button next"
-                        aria-label="Next LevelUp image"
-                    >
-                        &#10095;
-                    </button>
+                    <button type="button" class="slide-button prev"
+                            aria-label="Previous LevelUp image">&#10094;</button>
+
+                    <button type="button" class="slide-button next"
+                            aria-label="Next LevelUp image">&#10095;</button>
 
                     <div class="slide-dots">
-                        <button type="button" class="dot active" aria-label="Show image 1"></button>
-                        <button type="button" class="dot" aria-label="Show image 2"></button>
+                        <button type="button" class="dot active"
+                                aria-label="Show image 1"></button>
+                        <button type="button" class="dot"
+                                aria-label="Show image 2"></button>
+                        <button type="button" class="dot"
+                                aria-label="Show image 3"></button>
                     </div>
 
                 </div>
@@ -379,24 +366,18 @@
                     </div>
 
                     <div class="project-details">
-
                         <h4>What I learned</h4>
-
                         <p>
                             Creating website layouts, working with CSS styling
                             and building different pages within one website.
                         </p>
-
                     </div>
 
-                    <a
-                        href="https://github.com/RickMohlen-dev/Opdracht-Daan"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link"
-                    >
-                        View on GitHub
-                        <span>↗</span>
+                    <a href="https://github.com/RickMohlen-dev/Opdracht-Daan"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View on GitHub <span>↗</span>
                     </a>
 
                 </div>
@@ -409,29 +390,23 @@
 
                 <div class="project-slideshow">
 
-                    <img
-                        src="images/taskmanager.png"
-                        alt="Python Task Manager application"
-                        class="slide active"
-                    >
-                    <button
-                        type="button"
-                        class="slide-button prev"
-                        aria-label="Previous Task Manager image"
-                    >
-                        &#10094;
-                    </button>
+                    <img src="images/taskmanager.png"
+                         alt="Python Task Manager application"
+                         class="slide active">
 
-                    <button
-                        type="button"
-                        class="slide-button next"
-                        aria-label="Next Task Manager image"
-                    >
-                        &#10095;
-                    </button>
+                    <button type="button" class="slide-button prev"
+                            aria-label="Previous Task Manager image">&#10094;</button>
+
+                    <button type="button" class="slide-button next"
+                            aria-label="Next Task Manager image">&#10095;</button>
 
                     <div class="slide-dots">
-                        <button type="button" class="dot active" aria-label="Show image 1"></button>
+                        <button type="button" class="dot active"
+                                aria-label="Show image 1"></button>
+                        <button type="button" class="dot"
+                                aria-label="Show image 2"></button>
+                        <button type="button" class="dot"
+                                aria-label="Show image 3"></button>
                     </div>
 
                 </div>
@@ -453,24 +428,18 @@
                     </div>
 
                     <div class="project-details">
-
                         <h4>What I learned</h4>
-
                         <p>
                             Working with Python, managing application data
                             and running an application inside Docker.
                         </p>
-
                     </div>
 
-                    <a
-                        href="https://github.com/RickMohlen-dev/Assignment"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link"
-                    >
-                        View on GitHub
-                        <span>↗</span>
+                    <a href="https://github.com/RickMohlen-dev/Assignment"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View on GitHub <span>↗</span>
                     </a>
 
                 </div>
@@ -482,52 +451,52 @@
     </section>
 
 
-<!-- GitHub Section -->
+    <!-- GitHub Section -->
     <section id="github" class="reveal">
 
-    <div class="github-container">
+        <div class="github-container">
 
-        <div class="github-info">
+            <div class="github-info">
 
-            <span class="section-label">CODE & DEVELOPMENT</span>
+                <span class="section-label">CODE & DEVELOPMENT</span>
 
-            <h2>Explore My GitHub</h2>
+                <h2>Explore My GitHub</h2>
 
-            <p>
-                A collection of my projects, experiments and progress
-                as a Software Developer student. Feel free to explore
-                my repositories and see what I'm working on.
-            </p>
+                <p>
+                    A collection of my projects, experiments and progress
+                    as a Software Developer student. Feel free to explore
+                    my repositories and see what I'm working on.
+                </p>
 
-            <a
-                href="https://github.com/RickMohlen-dev"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="github-button"
-            >
-                <span>View My GitHub</span>
-                <span>↗</span>
-            </a>
+                <a href="https://github.com/RickMohlen-dev"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="github-button">
 
-        </div>
+                    <span>View My GitHub</span>
+                    <span>↗</span>
 
-        <div class="github-card">
+                </a>
 
-            <div class="github-card-icon">
-                <span>GH</span>
             </div>
 
-            <h3>RickMohlen-dev</h3>
+            <div class="github-card">
 
-            <p>Software Developer Student</p>
+                <div class="github-card-icon">
+                    <span>GH</span>
+                </div>
 
-            <span class="github-card-label">
-                PROJECTS · CODE · DEVELOPMENT
-            </span>
+                <h3>RickMohlen-dev</h3>
+
+                <p>Software Developer Student</p>
+
+                <span class="github-card-label">
+                    PROJECTS · CODE · DEVELOPMENT
+                </span>
+
+            </div>
 
         </div>
-
-    </div>
 
     </section>
 
@@ -535,38 +504,24 @@
     <!-- Contact Section -->
     <section id="contact" class="reveal">
 
-        <div class="contact-container">
+        <div class="section-heading">
 
-            <div class="contact-info">
+            <span class="section-label">GET IN TOUCH</span>
 
-                <span class="section-label">GET IN TOUCH</span>
+            <h2>Contact Me</h2>
 
-                <h2>Let's Work Together</h2>
+            <p>
+                Interested in my work or want to get in touch?
+                Feel free to send me an email.
+            </p>
 
-                <p>
-                    I'm always interested in learning new things,
-                    improving my skills and connecting with people.
-                    Feel free to get in touch!
-                </p>
+            <a href="mailto:rickmohlen@gmail.com"
+               class="hero-button primary">
 
-            </div>
+                Send Me an Email
+                <span>↗</span>
 
-            <div class="contact-card">
-
-                <span class="contact-card-label">EMAIL ME</span>
-
-                <h3>Have a project in mind?</h3>
-
-                <p>
-                    Send me an email and let's get in touch.
-                </p>
-
-                <a href="mailto:rickmohlen@gmail.com" class="contact-button">
-                    Send me an email
-                    <span>↗</span>
-                </a>
-
-            </div>
+            </a>
 
         </div>
 
@@ -576,10 +531,13 @@
     <!-- Footer -->
     <footer>
 
-        <p>© 2026 Rick Möhlen. All rights reserved.</p>
+        <p>
+            © 2026 Rick Möhlen. Built with HTML, CSS & JavaScript.
+        </p>
+
+        <a href="#home">Back to top ↑</a>
 
     </footer>
 
 </body>
-
 </html>
