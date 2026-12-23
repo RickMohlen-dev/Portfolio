@@ -26,6 +26,7 @@
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
+            <a href="#github">GitHub</a>
         </div>
     </nav>
 
@@ -58,6 +59,12 @@
                 <a href="#contact" class="hero-button secondary">
                     Contact Me
                 </a>
+                <a href="documents/CVRick.pdf"
+                class="hero-button secondary"
+                download>
+                Download CV
+                <span>↓</span>
+                </a>
 
             </div>
 
@@ -72,7 +79,7 @@
 
 
     <!-- About Section -->
-    <section id="about">
+    <section id="about" class="reveal">
 
         <div class="about-container">
 
@@ -129,7 +136,7 @@
 
 
     <!-- Skills Section -->
-    <section id="skills">
+    <section id="skills" class="reveal">
 
         <div class="section-heading">
 
@@ -172,7 +179,6 @@
 
             </div>
 
-
             <!-- Backend -->
             <div class="skill-card">
 
@@ -187,7 +193,6 @@
                 </div>
 
             </div>
-
 
             <!-- Database -->
             <div class="skill-card">
@@ -210,7 +215,7 @@
 
 
     <!-- Projects Section -->
-    <section id="projects">
+    <section id="projects" class="reveal">
 
         <div class="section-heading">
 
@@ -231,12 +236,48 @@
             <!-- Personal Portfolio -->
             <div class="project-card">
 
-                <div class="project-image-container">
+                <div class="project-slideshow">
+
                     <img
-                        src="images/personal-portfolio.png"
-                        alt="Personal Portfolio website screenshot"
-                        class="project-image"
+                        src="images/portfolio-home.png"
+                        alt="Personal Portfolio homepage"
+                        class="slide active"
                     >
+
+                    <img
+                        src="images/portfolio-projects.png"
+                        alt="Personal Portfolio projects page"
+                        class="slide"
+                    >
+
+                    <img
+                        src="images/portfolio-skills.png"
+                        alt="Personal Portfolio skills page"
+                        class="slide"
+                    >
+
+                    <button
+                        type="button"
+                        class="slide-button prev"
+                        aria-label="Previous portfolio image"
+                    >
+                        &#10094;
+                    </button>
+
+                    <button
+                        type="button"
+                        class="slide-button next"
+                        aria-label="Next portfolio image"
+                    >
+                        &#10095;
+                    </button>
+
+                    <div class="slide-dots">
+                        <button type="button" class="dot active" aria-label="Show image 1"></button>
+                        <button type="button" class="dot" aria-label="Show image 2"></button>
+                        <button type="button" class="dot" aria-label="Show image 3"></button>
+                    </div>
+
                 </div>
 
                 <div class="project-content">
@@ -267,7 +308,7 @@
                     </div>
 
                     <a
-                        href="JOUW_PORTFOLIO_GITHUB_LINK"
+                        href="https://github.com/RickMohlen-dev/Portfolio"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="project-link"
@@ -299,22 +340,24 @@
                     >
 
                     <button
+                        type="button"
                         class="slide-button prev"
-                        onclick="changeSlide(-1)"
+                        aria-label="Previous LevelUp image"
                     >
                         &#10094;
                     </button>
 
                     <button
+                        type="button"
                         class="slide-button next"
-                        onclick="changeSlide(1)"
+                        aria-label="Next LevelUp image"
                     >
                         &#10095;
                     </button>
 
                     <div class="slide-dots">
-                        <span class="dot active"></span>
-                        <span class="dot"></span>
+                        <button type="button" class="dot active" aria-label="Show image 1"></button>
+                        <button type="button" class="dot" aria-label="Show image 2"></button>
                     </div>
 
                 </div>
@@ -364,12 +407,33 @@
             <!-- Task Manager -->
             <div class="project-card">
 
-                <div class="project-image-container">
+                <div class="project-slideshow">
+
                     <img
-                        src="images/task-manager.png"
-                        alt="Python Task Manager application screenshot"
-                        class="project-image"
+                        src="images/taskmanager.png"
+                        alt="Python Task Manager application"
+                        class="slide active"
                     >
+                    <button
+                        type="button"
+                        class="slide-button prev"
+                        aria-label="Previous Task Manager image"
+                    >
+                        &#10094;
+                    </button>
+
+                    <button
+                        type="button"
+                        class="slide-button next"
+                        aria-label="Next Task Manager image"
+                    >
+                        &#10095;
+                    </button>
+
+                    <div class="slide-dots">
+                        <button type="button" class="dot active" aria-label="Show image 1"></button>
+                    </div>
+
                 </div>
 
                 <div class="project-content">
@@ -418,8 +482,58 @@
     </section>
 
 
+<!-- GitHub Section -->
+    <section id="github" class="reveal">
+
+    <div class="github-container">
+
+        <div class="github-info">
+
+            <span class="section-label">CODE & DEVELOPMENT</span>
+
+            <h2>Explore My GitHub</h2>
+
+            <p>
+                A collection of my projects, experiments and progress
+                as a Software Developer student. Feel free to explore
+                my repositories and see what I'm working on.
+            </p>
+
+            <a
+                href="https://github.com/RickMohlen-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="github-button"
+            >
+                <span>View My GitHub</span>
+                <span>↗</span>
+            </a>
+
+        </div>
+
+        <div class="github-card">
+
+            <div class="github-card-icon">
+                <span>GH</span>
+            </div>
+
+            <h3>RickMohlen-dev</h3>
+
+            <p>Software Developer Student</p>
+
+            <span class="github-card-label">
+                PROJECTS · CODE · DEVELOPMENT
+            </span>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
     <!-- Contact Section -->
-    <section id="contact">
+    <section id="contact" class="reveal">
 
         <div class="contact-container">
 
